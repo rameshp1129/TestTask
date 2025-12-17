@@ -1,0 +1,17 @@
+server:
+  port: 8888
+spring:
+  application:
+    name: walletService
+  datasource:
+    url: jdbc:postgresql://localhost:5432/walletdb
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  liquibase:
+     change-log: classpath:db/changelog/changelog-master.xml
